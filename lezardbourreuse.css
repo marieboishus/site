@@ -47,3 +47,7 @@ main {
 .accueil:hover {
   transform: scale(150%);
 }
+
+.basdepage {
+  border-top: 1px solid white;
+}
