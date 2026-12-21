@@ -26,6 +26,7 @@ body {
 
 /* partie interactive */
 
+
 /* Le conteneur de la photo devient le référentiel */
 .photo-interactive {
   position: relative;
@@ -264,16 +265,16 @@ body {
 
 
 .image-hover {
-  position: absolute;
+  position: fixed;
 
-  width: 25rem;
-  max-width: 85vw;
+  width: 40rem;
+  max-width: calc(100vw - 2rem);
   max-height: 80vh;
   height: auto;
   object-fit: contain;
 
-  left: 50%;
-  top: 50%;
+  left: 50vw;
+  top: 50vh;
   transform: translate(-50%, -50%);
 
   opacity: 0;
