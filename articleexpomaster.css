@@ -1,0 +1,527 @@
+.karla-normal {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.karla-extra-light {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.karla-bold {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  font-family: karla;
+  background-color: rgb(196, 196, 196);
+}
+
+/* partie interactive */
+
+/* Le conteneur de la photo devient le référentiel */
+.photo-interactive {
+  position: relative;
+  width: 100%;
+}
+
+/* La photo conserve ses proportions */
+.photo-interactive > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Les zones interactives */
+.zone {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.10);
+  outline: 3px solid rgba(255, 255, 255, 0.20);
+}
+
+/* Positionnement des zones de textes */
+.zone-presexpo {
+  left: 14%;
+  top: 8%;
+  width: 20%;
+  height: 18%;
+}
+
+.zone-A {
+  left: 8%;
+  top: 9%;
+  width: 12%;
+  height: 11%;
+}
+
+.zone-1 {
+  left: 8%;
+  top: 22%;
+  width: 14%;
+  height: 11%;
+}
+
+.zone-protcoursedessin {
+  left: 51%;
+  top: 40%;
+  width: 8%;
+  height: 6%;
+}
+
+.zone-B {
+  left: 27%;
+  top: 30%;
+  width: 10%;
+  height: 9%;
+}
+
+.zone-2 {
+  left: 27%;
+  top: 40%;
+  width: 10%;
+  height: 9%;
+}
+
+.zone-feuilles {
+  left: 52%;
+  top: 10%;
+  width: 10%;
+  height: 10%;
+}
+
+.zone-prottweet {
+  left: 71%;
+  top: 26%;
+  width: 7%;
+  height: 5%;
+}
+
+.zone-3 {
+  left: 28%;
+  top: 54%;
+  width: 10%;
+  height: 9%;
+}
+
+.zone-protrecit {
+  left: 62%;
+  top: 53%;
+  width: 7%;
+  height: 4%;
+}
+
+.zone-consignefragment {
+  left: 65%;
+  top: 68%;
+  width: 11%;
+  height: 4%;
+}
+
+.zone-lezard {
+  left: 52%;
+  top: 43%;
+  width: 10%;
+  height: 9%;
+}
+
+.zone-bourreuse {
+  left: 64%;
+  top: 42%;
+  width: 10%;
+  height: 10%;
+}
+
+/* Positionnement des zones d'images */
+.zone-sitevda {
+  left: 27%;
+  top: 48%;
+  width: 28%;
+  height: 25%;
+}
+
+.zone-schemarelations {
+  left: 62%;
+  top: 49%;
+  width: 30%;
+  height: 25%;
+}
+
+.zone-sitelezardbourreuse {
+  left: 36%;
+  top: 38%;
+  width: 21%;
+  height: 31%;
+}
+
+.zone-zoneillucailloumassage {
+  left: 2%;
+  top: 45%;
+  width: 30%;
+  height: 21%;
+}
+
+.zone-zoneilluthermique {
+  left: 16%;
+  top: 24%;
+  width: 20%;
+  height: 21%;
+}
+
+.zone-zoneilluorganigramme {
+  left: 36%;
+  top: 15%;
+  width: 16%;
+  height: 20%;
+}
+
+.zone-zoneilludocumentaire {
+  left: 58%;
+  top: 19%;
+  width: 18%;
+  height: 12%;
+}
+
+.zone-zoneillubourreuse {
+  left: 79%;
+  top: 18%;
+  width: 16%;
+  height: 13%;
+}
+
+.zone-droitesitelezbour {
+  left: 43%;
+  top: 53%;
+  width: 18%;
+  height: 18%;
+}
+
+.zone-tweet {
+  left: 35%;
+  top: 10%;
+  width: 12%;
+  height: 4%;
+}
+
+.zone-dessinbalaisderoues {
+  left: 43%;
+  top: 20%;
+  width: 27%;
+  height: 15%;
+}
+
+.zone-sitecourseetdessin {
+  left: 26%;
+  top: 33%;
+  width: 29%;
+  height: 15%;
+}
+
+.zone-consignescourseetdessin {
+  left: 62%;
+  top: 63%;
+  width: 13%;
+  height: 13%;
+}
+
+.zone-protodos {
+  left: 63%;
+  top: 17%;
+  width: 14%;
+  height: 13%;
+}
+
+.zone-protobandouliere {
+  left: 78%;
+  top: 15%;
+  width: 17%;
+  height: 16%;
+}
+
+.zone-prototourdecou {
+  left: 74%;
+  top: 55%;
+  width: 11%;
+  height: 10%;
+}
+
+.zone-video {
+  left: 18%;
+  top: 48%;
+  width: 67%;
+  height: 30%;
+}
+
+
+
+.image-hover {
+  position: absolute;
+
+  width: 25rem;
+  max-width: 85vw;
+  max-height: 80vh;
+  height: auto;
+  object-fit: contain;
+
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+
+  opacity: 0;
+  visibility: hidden;
+
+  pointer-events: none;
+
+  z-index: 30;
+  transition: opacity 0.8s ease;
+}
+
+/* Apparition au survol de la zone */
+.zone:hover .image-hover,
+.zone:focus-visible .image-hover {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Lightbox vidéo */
+
+.lightbox-video iframe {
+  display: block;
+
+  width: 90vw;
+  max-width: 70rem;
+
+  aspect-ratio: 16 / 9;
+  height: auto;
+
+  border: none;
+}
+
+/* Survol de la photo : mise en évidence du texte */
+.exposition:has(.zone-presexpo:hover, .zone-presexpo:focus-visible)
+#texte-presexpo,
+.exposition:has(.zone-A:hover, .zone-A:focus-visible)
+#texte-A,
+.exposition:has(.zone-1:hover, .zone-1:focus-visible)
+#texte-1,
+.exposition:has(.zone-protcoursedessin:hover, .zone-protcoursedessin:focus-visible)
+#texte-protcoursedessin,
+.exposition:has(.zone-B:hover, .zone-B:focus-visible)
+#texte-B,
+.exposition:has(.zone-feuilles:hover, .zone-feuilles:focus-visible)
+#texte-feuilles,
+.exposition:has(.zone-prottweet:hover, .zone-prottweet:focus-visible)
+#texte-prottweet,
+.exposition:has(.zone-3:hover, .zone-3:focus-visible)
+#texte-3,
+.exposition:has(.zone-protrecit:hover, .zone-protrecit:focus-visible)
+#texte-protrecit,
+.exposition:has(.zone-consignefragment:hover, .zone-consignefragment:focus-visible)
+#texte-consignefragment,
+.exposition:has(.zone-lezard:hover, .zone-lezard:focus-visible)
+#texte-lezard,
+.exposition:has(.zone-bourreuse:hover, .zone-bourreuse:focus-visible)
+#texte-bourreuse,
+.exposition:has(.zone-2:hover, .zone-2:focus-visible)
+#texte-2 {
+  background: #f0e9d8;
+  outline: 2px solid #b69b68;
+}
+
+/* Transitions */
+.zone,
+article {
+  transition: background 0.2s ease, outline 0.2s ease;
+}
+
+/* Accessibilité clavier */
+.zone:focus-visible {
+  outline: 2px solid white;
+  background: rgba(255,255,255,0.3);
+  z-index: 20;
+}
+
+.zone:hover {
+  background: rgba(255, 255, 255, 0.2);
+  outline: 2px solid white;
+  z-index: 20;
+}
+
+.texte {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: 280px;
+  padding: 1rem;
+
+  background: white;
+  color: #222;
+  opacity: 0;
+  visibility: hidden;
+
+  transition: opacity 0.2s ease;
+}
+
+
+
+/* LIGHTBOX : affichage plein écran */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 3rem;
+  background: rgba(0, 0, 0, 0.60);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Ouverture de la lightbox */
+.lightbox:target {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Image en plein écran */
+.lightbox img {
+  display: block;
+  max-width: 95vw;
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Lightbox : Croix de fermeture */
+.lightbox-fermer {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+
+  color: white;
+  font-size: 3rem;
+  line-height: 1;
+  text-decoration: none;
+
+  transition: opacity 0.2s ease;
+}
+
+.lightbox-fermer:hover {
+  opacity: 0.6;
+}
+
+
+
+
+.colonnestexte {
+  column-width: 30em;
+}
+
+.vignette {
+  border-radius: 3%;
+  max-width: 100%;
+  max-height: 200px;   /* la hauteur max que tu tolères */
+  width: auto;
+  height: auto;
+}
+
+.vignaccueil {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.case {
+  padding: 1rem;
+  max-width: 300px;
+  width: 100%;
+  overflow: hidden;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+.sousdiv {
+  border: 2px solid transparent;
+}
+
+.sousdiv:hover {
+  cursor: pointer;
+  border: 2px solid white;
+}
+
+.sousdiv:hover a {
+  font-weight: 700;
+  color: white;
+}
+
+.accueil:hover {
+  transform: scale(150%);
+}
+
+.titre {
+  border-top: 1px solid white;
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+h1 {
+  font-size: 35px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3 {
+  font-size: 20px
+}
+
+.basdepage {
+  border-top: 1px solid white;
+}
+
+.pretitre {
+  height: 3rem;
+}
+
+.container-accueil {
+  width: 100%;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  margin-left: auto;
+  margin-right: auto;  
+}
+
+@media (min-width: 768px) {
+  .container-accueil {
+    padding-left: 9rem;
+    padding-right: 9rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .container-accueil {
+    padding-left: 15rem;
+    padding-right: 15rem;
+  }
+}
