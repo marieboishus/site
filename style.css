@@ -147,6 +147,20 @@ mark {
   }
 }
 
+.videoresponsive iframe {
+  display: block;
+
+  width: 100%;
+  max-width: 70rem;
+
+  aspect-ratio: 16 / 9;
+  height: auto;
+
+  border: none;
+}
+
+
+
 
 
 /* pour les différentes pages */
@@ -221,7 +235,7 @@ mark {
   grid-template-rows:
     [rows1] 27rem;
   grid-template-columns:
-    [cols11] 20rem 
+    [cols11] 10rem 
     [cols12] 40rem 
     [cols13] 5rem 
     [cols14] 35rem 
@@ -238,7 +252,7 @@ mark {
   grid-template-rows:
     [rows2] 27rem;
   grid-template-columns:
-    [cols21] 20rem 
+    [cols21] 10rem 
     [cols22] 30rem 
     [cols23] 15rem 
     [cols24] 35rem 
